@@ -1,10 +1,11 @@
 import { use, useState } from "react";
-import AvailablePlayers from "../AvailablePlayers/AvailablePlayer";
+import AvailablePlayers from "./AvailablePlayer";
+import SelectedPlayers from "./SelectedPlayers/SelectedPlayers";
 
-const Players = ({ playersPromise }) => {
+const Players = ({ playersPromise, setCoin, Coin }) => {
   const players = use(playersPromise);
   const [selectedType, setSelectedType] = useState("available");
-  console.log(selectedType, "selectedType");
+  const [selectedPlayers, setSelectedPlayers] = useState([]);
 
   return (
     <div className="container mx-auto my-15">
@@ -12,7 +13,9 @@ const Players = ({ playersPromise }) => {
         {selectedType === "available" ? (
           <h2 className="font-bold text-3xl">Available Players</h2>
         ) : (
-          <h2 className="font-bold text-3xl">Selected Players</h2>
+          <h2 className="font-bold text-3xl">
+            Selected Players ({selectedPlayers.length}/{players.length})
+          </h2>
         )}
         <div>
           <button
@@ -25,12 +28,28 @@ const Players = ({ playersPromise }) => {
             onClick={() => setSelectedType("selected")}
             className={`btn ${selectedType === "selected" ? "bg-[#E7FE29]" : ""} rounded-l-none rounded-r-2xl`}
           >
-            Selected (0)
+            Selected ({selectedPlayers.length})
           </button>
         </div>
       </div>
 
-      <AvailablePlayers players={players} />
+      {selectedType === "available" ? (
+        <AvailablePlayers
+          players={players}
+          setCoin={setCoin}
+          Coin={Coin}
+          selectedPlayers={selectedPlayers}
+          setSelectedPlayers={setSelectedPlayers}
+        />
+      ) : (
+        <SelectedPlayers
+          setCoin={setCoin}
+          Coin={Coin}
+          selectedPlayers={selectedPlayers}
+          players={players}
+          setSelectedPlayers={setSelectedPlayers}
+        />
+      )}
     </div>
   );
 };

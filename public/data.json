@@ -1,110 +1,122 @@
 [
   {
+    "playerId": "0",
     "playerImage": "https://picsum.photos/id/64/300/300",
     "playerName": "Virat Kohli",
     "playerRole": "All-Rounder",
     "playerRating": 9.8,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "Right-Arm-Medium",
-    "price": 15000000
+    "price": 15000
   },
   {
+    "playerId": "1",
     "playerImage": "https://picsum.photos/id/65/300/300",
     "playerName": "Rohit Sharma",
     "playerRole": "Batsman",
     "playerRating": 9.5,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "Right-Arm-Off-Spin",
-    "price": 14000000
+    "price": 14000
   },
   {
+    "playerId": "2",
     "playerImage": "https://picsum.photos/id/66/300/300",
     "playerName": "Jasprit Bumrah",
     "playerRole": "Bowler",
     "playerRating": 9.7,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "Right-Arm-Fast",
-    "price": 13500000
+    "price": 13500
   },
   {
+    "playerId": "3",
     "playerImage": "https://picsum.photos/id/67/300/300",
     "playerName": "Hardik Pandya",
     "playerRole": "All-Rounder",
     "playerRating": 9.3,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "Right-Arm-Medium-Fast",
-    "price": 12500000
+    "price": 12500
   },
   {
+    "playerId": "4",
     "playerImage": "https://picsum.photos/id/68/300/300",
     "playerName": "Suryakumar Yadav",
     "playerRole": "Batsman",
     "playerRating": 9.1,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "Right-Arm-Off-Spin",
-    "price": 11000000
+    "price": 11000
   },
   {
+    "playerId": "5",
     "playerImage": "https://picsum.photos/id/69/300/300",
     "playerName": "KL Rahul",
     "playerRole": "Wicket-Keeper",
     "playerRating": 8.9,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "N/A",
-    "price": 10500000
+    "price": 10500
   },
   {
+    "playerId": "6",
     "playerImage": "https://picsum.photos/id/70/300/300",
     "playerName": "Ravindra Jadeja",
     "playerRole": "All-Rounder",
     "playerRating": 9.4,
     "battingStyle": "Left-Hand-Bat",
     "bowlingStyle": "Left-Arm-Orthodox",
-    "price": 12000000
+    "price": 12000
   },
   {
+    "playerId": "7",
     "playerImage": "https://picsum.photos/id/71/300/300",
     "playerName": "Mohammed Shami",
     "playerRole": "Bowler",
     "playerRating": 9.0,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "Right-Arm-Fast",
-    "price": 9500000
+    "price": 9500
   },
   {
+    "playerId": "8",
     "playerImage": "https://picsum.photos/id/72/300/300",
     "playerName": "Shubman Gill",
     "playerRole": "Batsman",
     "playerRating": 8.8,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "N/A",
-    "price": 9800000
+    "price": 9800
   },
   {
+    "playerId": "9",
     "playerImage": "https://picsum.photos/id/73/300/300",
     "playerName": "Axar Patel",
     "playerRole": "All-Rounder",
     "playerRating": 8.7,
     "battingStyle": "Left-Hand-Bat",
     "bowlingStyle": "Left-Arm-Orthodox",
-    "price": 9000000
+    "price": 9000
   },
   {
+    "playerId": "10",
     "playerImage": "https://picsum.photos/id/74/300/300",
     "playerName": "Arshdeep Singh",
     "playerRole": "Bowler",
     "playerRating": 8.6,
     "battingStyle": "Left-Hand-Bat",
     "bowlingStyle": "Left-Arm-Fast",
-    "price": 8500000
+    "price": 8500
   },
   {
+    "playerId": "11",
     "playerImage": "https://picsum.photos/id/75/300/300",
     "playerName": "Rishabh Pant",
     "playerRole": "Wicket-Keeper",
     "playerRating": 9.2,
     "battingStyle": "Left-Hand-Bat",
     "bowlingStyle": "N/A",
-    "price": 11500000
+    "price": 11500
   }
 ]

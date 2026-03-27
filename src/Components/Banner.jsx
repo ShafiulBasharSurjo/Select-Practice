@@ -8,7 +8,6 @@ const Banner = () => {
       style={{ backgroundImage: `url(${bannerbg})` }}
       className="min-h-[40vh] bg-no-repeat bg-cover bg-center bg-black flex items-center justify-center relative container mx-auto rounded-3xl"
     >
-      <h1>Banner</h1>
       <img src={bannerlogo} alt="" className="w-auto max-h-full p-4" />
     </div>
   );
